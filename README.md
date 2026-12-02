@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Rohan Naik
 
-\<h3 align="center">☕ Java Backend Developer | Spring Learner | Problem Solver\</h3>
+<h3 align="center">☕ Java Backend Developer | Spring Learner | Problem Solver\</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Learning+Spring+Boot;Building+Real-World+Projects;Always+Learning+New+Things](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Java+Backend+Developer;Learning+Spring+Boot;Building+Real-World+Projects;Always+Learning+New+Things)" alt="Typing animation"/>
 \</p>
 
@@ -21,7 +21,7 @@
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/rohannaik2349-rgb](https://github.com/rohannaik2349-rgb)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:rohannaik2349\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+<p align="center">   \<a href="[https://github.com/rohannaik2349-rgb](https://github.com/rohannaik2349-rgb)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   </a>   \<a href="mailto\:rohannaik2349\@gmail.com">     <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   </a> </p>
 
 ---
 
