@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 🇮🇳 Developer from India.
+
 - 🔭 Currently working on [ShadowBase](https://github.com/Rajan3103/ShadowBase).
 - 🌱 Currently learning **Spring Framework and Spring Boot**.
 - 💻 Interested in Java Backend Development, REST APIs and Database Management.
